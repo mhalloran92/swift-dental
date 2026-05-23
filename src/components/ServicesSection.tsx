@@ -34,7 +34,7 @@ export default function ServicesSection({ onBookClick }: ServicesSectionProps) {
               Who we help
             </p>
             <div className="flex flex-wrap justify-center gap-2">
-              {["Desk workers", "Active professionals", "Athletes", "New parents"].map((tag) => (
+              {["New patients", "Families", "Cosmetic", "Emergency"].map((tag) => (
                 <Badge key={tag} variant="secondary" className="text-xs">
                   {tag}
                 </Badge>

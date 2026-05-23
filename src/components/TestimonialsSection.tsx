@@ -4,26 +4,25 @@ import { Badge } from "@/components/ui/badge";
 
 const testimonials = [
   {
-    quote:
-      "Three weeks in and the chronic lower back pain I'd dealt with for years is almost completely gone.",
+    tag: "Teeth cleaning · First visit",
+    quote: "I'd avoided the dentist for years. They were straightforward, no pressure, and had me in and out in 45 minutes.",
     name: "Sarah",
-    detail: "34, Marketing Director",
-    tag: "Lower back pain · 6 weeks",
+    detail: "31, Project Manager",
     featured: true,
   },
   {
-    quote:
-      "Dr. Grant Parnagian gave me a clear plan from day one. No guesswork, just steady improvement.",
+    tag: "Teeth whitening · 1 session",
+    quote: "Results were immediately noticeable. They walked me through exactly what to expect before starting.",
     name: "Mark",
-    detail: "42, Software Engineer",
-    tag: "Neck & shoulder pain · 8 visits",
+    detail: "45, Sales Director",
+    featured: false,
   },
   {
-    quote:
-      "I can finally sit through a full workday without pain. Should have come here months ago.",
+    tag: "Emergency visit · Same day",
+    quote: "Cracked a tooth on a Friday afternoon. They got me in within two hours. Couldn't ask for more.",
     name: "Elena",
-    detail: "29, Financial Analyst",
-    tag: "Desk-related tension · 4 weeks",
+    detail: "38, Nurse Practitioner",
+    featured: false,
   },
 ];
 

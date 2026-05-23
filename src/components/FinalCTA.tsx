@@ -20,7 +20,7 @@ export default function FinalCTA({ onBookClick }: FinalCTAProps) {
       >
         <h2 className="text-3xl md:text-5xl font-bold mb-4">Book Your Appointment</h2>
         <p className="text-muted-foreground text-lg mb-3">
-          Ready to take the next step toward less pain and better movement?
+          Ready to take the next step toward a healthier smile?
         </p>
         <p className="text-sm text-muted-foreground mb-8">
           The fastest way to schedule your visit is through our online booking system below.

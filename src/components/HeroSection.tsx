@@ -33,14 +33,13 @@ export default function HeroSection({ onBookClick }: HeroSectionProps) {
         <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.1] mb-6">
           End the Pain.
           <br />
-          <span className="text-primary">Restore Your Movement.</span>
+          <span className="text-primary">Restore Your Smile.</span>
         </h1>
         <p className="text-lg md:text-xl text-muted-foreground max-w-xl mx-auto mb-3">
           {siteConfig.description}
         </p>
         <p className="text-sm text-muted-foreground max-w-xl mx-auto mb-10">
-          Built for busy professionals who need clear plans, predictable progress, and respect for
-          their time in {siteConfig.location.city}.
+          Comfortable, modern dental care with clear plans and no surprises in {siteConfig.location.city}.
         </p>
         <div className="flex flex-col sm:inline-flex sm:flex-row sm:items-center sm:justify-center gap-3 sm:gap-4">
           <Button

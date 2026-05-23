@@ -6,18 +6,17 @@ const visitSteps = [
   {
     label: "Step 1",
     title: "Conversation & history",
-    description: "We start with your goals, health history, and what’s been limiting you day to day.",
+    description: "We start with your dental history, current concerns, and any anxiety or preferences we should know about.",
   },
   {
     label: "Step 2",
-    title: "Assessment & testing",
-    description: "Posture, movement, and hands-on assessment to understand what’s driving your pain.",
+    title: "Exam & X-rays",
+    description: "A thorough exam with digital X-rays so we can show you exactly what we’re looking at.",
   },
   {
     label: "Step 3",
     title: "Treatment & plan",
-    description:
-      "Same-day care when appropriate, plus a clear, realistic plan for follow-up visits or home work.",
+    description: "Same-day treatment when appropriate, plus a clear plan with costs explained upfront.",
   },
 ];
 
@@ -30,7 +29,7 @@ export default function LogisticsSection() {
         <div className="text-center mb-12 md:mb-16">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">What to Expect</h2>
           <p className="text-muted-foreground max-w-xl mx-auto">
-            A private, professional clinic environment focused entirely on your recovery.
+            A clean, modern dental environment focused entirely on your comfort.
           </p>
         </div>
 
@@ -44,7 +43,7 @@ export default function LogisticsSection() {
               <div>
                 <p className="font-semibold mb-1">Location</p>
                 <p className="text-sm text-muted-foreground">
-                  Moorestown, New Jersey · Private, appointment-based clinic setting.
+                  [City] · Private, appointment-based dental clinic.
                 </p>
               </div>
             </div>
@@ -84,10 +83,10 @@ export default function LogisticsSection() {
                 <p className="font-semibold mb-3">Best For</p>
                 <div className="flex flex-wrap gap-2">
                   {[
-                    "Desk-related pain",
-                    "Athletic overuse or strain",
-                    "Chronic neck or back pain",
-                    "Post-injury rehab (non-surgical)",
+                    "Preventive care",
+                    "Cosmetic work",
+                    "Emergency visits",
+                    "Family dentistry",
                   ].map((tag) => (
                     <Badge key={tag} variant="secondary" className="text-[11px] px-3 py-1 rounded-full">
                       {tag}
@@ -104,11 +103,11 @@ export default function LogisticsSection() {
               <div>
                 <p className="font-semibold mb-2">Not Ideal For</p>
                 <p className="text-sm text-muted-foreground mb-2">
-                  Emergency or high-risk situations that require immediate medical care.
+                  Dental emergencies requiring hospitalization or oral surgery beyond our scope.
                 </p>
                 <div className="inline-flex items-center gap-2 rounded-full bg-background/90 px-3 py-1 text-xs text-destructive border border-destructive/40">
                   <ArrowRight className="w-3 h-3" />
-                  <span>Call 911 or visit your nearest ER for chest pain, major trauma, or fractures.</span>
+                  <span>Call 911 or visit your nearest ER for facial trauma, severe swelling, or difficulty breathing.</span>
                 </div>
               </div>
             </div>
